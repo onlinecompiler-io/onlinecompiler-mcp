@@ -1,5 +1,7 @@
 # OnlineCompiler MCP Server
 
+[![OnlineCompiler.io MCP connector](https://glama.ai/mcp/connectors/io.onlinecompiler/compiler/badges/score.svg)](https://glama.ai/mcp/connectors/io.onlinecompiler/compiler)
+
 An [MCP](https://modelcontextprotocol.io) server that lets AI assistants execute code in 46 programming languages via [OnlineCompiler.io](https://onlinecompiler.io).
 
 Each run starts a fresh gVisor sandbox (512 MB RAM, 30 s timeout, no network access).
